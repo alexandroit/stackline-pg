@@ -8,14 +8,16 @@ const root = fileURLToPath(new URL('../', import.meta.url))
 const manifest = JSON.parse(await readFile(path.join(root, 'package.json'), 'utf8'))
 const expectedDependencies = {
   'pg-connection-string': '2.14.0',
-  'pg-pool': 'npm:@stackline/pg-pool@1.0.0',
+  'pg-pool': 'npm:@stackline/pg-pool@1.0.3',
   'pg-protocol': '1.16.0',
-  'pg-types': 'npm:@stackline/pg-types@1.0.0',
+  'pg-types': 'npm:@stackline/pg-types@1.0.3',
   pgpass: '1.0.6'
 }
 
 assert.equal(manifest.name, '@stackline/pg')
-assert.equal(manifest.version, '1.0.2')
+assert.match(manifest.version, /^\d+\.\d+\.\d+$/)
+const changelog = await readFile(path.join(root, 'CHANGELOG.md'), 'utf8')
+assert.ok(changelog.includes(`## ${manifest.version} - `), 'current version must have a changelog entry')
 assert.equal(manifest.main, './lib')
 assert.deepEqual(manifest.engines, { node: '>=16' })
 assert.deepEqual(manifest.dependencies, expectedDependencies)

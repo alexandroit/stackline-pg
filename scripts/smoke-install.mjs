@@ -6,6 +6,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
+const metadata = JSON.parse(await readFile(path.join(root, 'package.json'), 'utf8'))
 const npm = process.platform === 'win32' ? 'npm.cmd' : 'npm'
 const temporary = await mkdtemp(path.join(os.tmpdir(), 'stackline-pg-smoke-'))
 
@@ -92,7 +93,7 @@ assert.equal(Pool, pg.Pool)
     'utf8'
   ))
   assert.equal(installedManifest.name, '@stackline/pg')
-  assert.equal(installedManifest.version, '1.0.2')
+  assert.equal(installedManifest.version, metadata.version)
 }
 
 try {

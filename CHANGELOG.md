@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.5 - 2026-11-04
+
+- Refresh the published pool, type-parser, and development COPY-stream forks.
+- Use patched Node.js for current release gates while preserving legacy compatibility lanes.
+- Validate packed package versions against the release manifest.
+
 ## 1.0.2 - 2026-09-28
 
 - Pin verified Stackline maintenance forks under the existing dependency import names; see `DEPENDENCY_UPDATES.md`.

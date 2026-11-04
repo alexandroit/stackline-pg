@@ -10,9 +10,9 @@ recursively. The archived `xtend@4.0.2` leaf is absent.
 | Installed edge | Version | Role |
 | --- | ---: | --- |
 | `pg-connection-string` | `2.14.0` | Connection URL parser |
-| `pg-pool` | `npm:@stackline/pg-pool@1.0.0` | Dependency-free pool fork |
+| `pg-pool` | `npm:@stackline/pg-pool@1.0.3` | Dependency-free pool fork |
 | `pg-protocol` | `1.16.0` | Wire protocol parser and serializer |
-| `pg-types` | `npm:@stackline/pg-types@1.0.0` | Dependency-free type parser fork |
+| `pg-types` | `npm:@stackline/pg-types@1.0.3` | Dependency-free type parser fork |
 | `pgpass` | `1.0.6` | Password file support without the old `split2` edge |
 | `pg-cloudflare` | `1.4.0` | Optional Cloudflare socket adapter |
 

@@ -9,9 +9,9 @@ packages:
 | Package | Version | License |
 | --- | ---: | --- |
 | `pg-connection-string` | `2.14.0` | MIT |
-| `@stackline/pg-pool` | `1.0.0` | MIT |
+| `@stackline/pg-pool` | `1.0.3` | MIT |
 | `pg-protocol` | `1.16.0` | MIT |
-| `@stackline/pg-types` | `1.0.0` | MIT |
+| `@stackline/pg-types` | `1.0.3` | MIT |
 | `pgpass` | `1.0.6` | MIT |
 | `pg-cloudflare` | `1.4.0` | MIT |
 
