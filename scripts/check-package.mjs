@@ -10,7 +10,7 @@ const expectedDependencies = {
   'pg-connection-string': '2.14.0',
   'pg-pool': 'npm:@stackline/pg-pool@1.0.3',
   'pg-protocol': '1.16.0',
-  'pg-types': 'npm:@stackline/pg-types@1.0.3',
+  'pg-types': 'npm:@stackline/pg-types@1.0.4',
   pgpass: '1.0.6'
 }
 

@@ -29,8 +29,8 @@ jobs:
           - { node: '20', postgres: '18' }
           - { node: '22.23.4', postgres: '18' }
           - { node: '24.22.2', postgres: '18' }
-          - { node: '26.8.1', postgres: '18' }
-          - { node: '26.8.1', postgres: '13' }
+          - { node: '26.12.1', postgres: '18' }
+          - { node: '26.12.1', postgres: '13' }
     services:
       postgres:
         image: ghcr.io/railwayapp-templates/postgres-ssl:${{ matrix.postgres }}
@@ -84,7 +84,7 @@ jobs:
       - name: Inspect packed inventory
         run: npm run pack:check
       - name: Lint the exact tarball
-        if: matrix.node == '26.8.1' && matrix.postgres == '18'
+        if: matrix.node == '26.12.1' && matrix.postgres == '18'
         shell: bash
         run: |
           archive=$(npm pack --silent --ignore-scripts)
