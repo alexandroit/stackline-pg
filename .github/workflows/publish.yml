@@ -97,6 +97,10 @@ jobs:
           set -euo pipefail
           [[ "$EXPECTED_SOURCE_COMMIT" =~ ^[0-9a-f]{40}$ ]]
           [[ "$EXPECTED_PUBLICATION_RUN" =~ ^https://github.com/alexandroit/stackline-pg/actions/runs/[0-9]+/attempts/[0-9]+$ ]]
+      - name: Verify README version in the exact publish artifact
+        if: steps.registry.outputs.published != 'true'
+        run: python3 .github/scripts/check-release-readme.py artifact/*.tgz
+
       - name: Publish the exact CI tarball with provenance
         if: steps.registry.outputs.published == 'false'
         env:

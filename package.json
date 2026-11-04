@@ -1,6 +1,6 @@
 {
   "name": "@stackline/pg",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Maintained, dependency-reviewed PostgreSQL client compatible with pg 8.23.0",
   "type": "commonjs",
   "main": "./lib",
@@ -27,7 +27,7 @@
     "pg-cloudflare": "1.4.0"
   },
   "devDependencies": {
-    "pg-copy-streams": "npm:@stackline/pg-copy-streams@1.0.3"
+    "pg-copy-streams": "npm:@stackline/pg-copy-streams@1.0.5"
   },
   "scripts": {
     "test:unit": "node scripts/run-tests.mjs unit",

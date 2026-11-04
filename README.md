@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/pg/)** | **[npm](https://www.npmjs.com/package/@stackline/pg)** | **[Issues](https://github.com/alexandroit/stackline-pg/issues)** | **[Repository](https://github.com/alexandroit/stackline-pg)**
 
-**Current package version:** `1.0.4`
+**Current package version:** `1.0.6`
 
 ---
 
@@ -29,7 +29,7 @@ not affiliated with or endorsed by its maintainers.
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/pg@1.0.4` |
+| Package | `@stackline/pg@1.0.6` |
 | Node.js runtime | `>=16` |
 | CommonJS / primary entry | `./lib` |
 
