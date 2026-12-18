@@ -10,9 +10,16 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/pg/)** | **[npm](https://www.npmjs.com/package/@stackline/pg)** | **[Issues](https://github.com/alexandroit/stackline-pg/issues)** | **[Repository](https://github.com/alexandroit/stackline-pg)**
 
-**Current package version:** `1.0.6`
+**Current package version:** `1.0.7`
 
 ---
+
+## What's new in 1.0.7
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities.
 
 ## Why this package?
 
@@ -29,7 +36,7 @@ not affiliated with or endorsed by its maintainers.
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/pg@1.0.6` |
+| Package | `@stackline/pg@1.0.7` |
 | Node.js runtime | `>=16` |
 | CommonJS / primary entry | `./lib` |
 
